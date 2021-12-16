@@ -9,6 +9,7 @@
 * Insertion de données fictives
 ## Semaine 6:
 * Créer les vues de création en tout genre
+* Créer les modèles pour les différentes "tables"
 ## Semaine 7:
 * Ajout de l'affichage dynamique
 ## Semaine 8:
