@@ -5,7 +5,7 @@
 * Création des MCD/MLD
 * Étudiez les fonctionnements de MongoDB
 ## Semaine 5:
-* Création de la DB avec l'API
+* Création de la DB
 * Insertion de données fictives
 ## Semaine 6:
 * Créer les vues de création en tout genre
